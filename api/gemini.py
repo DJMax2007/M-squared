@@ -74,6 +74,19 @@ def analyze_feedback(issue_type, description):
     Ongoing unauthorized transactions or suspected account
     compromise should be classified as critical.
 
+    The selected issue type is provided by the customer
+    and may not accurately represent their feedback.
+
+    Determine the category, subcategory and priority
+    primarily from the description.
+
+    Do not assume that complaints are always high priority
+    or that compliments and suggestions are always low priority.
+
+    When the selected issue type conflicts with the
+    description, prioritize the actual content of the
+    description.
+
     Return a JSON object containing:
     category, subcategory, priority, priority_reason,
     summary, suggested_response.
@@ -83,7 +96,7 @@ def analyze_feedback(issue_type, description):
         model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
-            response_mime_type="application/json"
+            response_mime_type="application/json",
             temperature=0.0
         )
     )
