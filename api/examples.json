@@ -1,0 +1,102 @@
+[
+    {
+        "issue_type": "compliment",
+        "description": "Your customer service was excellent.",
+        "priority": "very_low"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "Please consider adding dark mode.",
+        "priority": "very_low"
+    },
+    {
+        "issue_type": "general",
+        "description": "I really like the new website design.",
+        "priority": "very_low"
+    },
+    {
+        "issue_type": "other",
+        "description": "Just wanted to thank everyone for their hard work.",
+        "priority": "very_low"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "What payment methods do you accept?",
+        "priority": "low"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "The website takes two extra seconds to load but works normally.",
+        "priority": "low"
+    },
+    {
+        "issue_type": "general",
+        "description": "I noticed a spelling mistake on your homepage.",
+        "priority": "low"
+    },
+    {
+        "issue_type": "other",
+        "description": "Where can I find the instructions for changing my profile picture?",
+        "priority": "low"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "My order arrived with the wrong color and I need an exchange.",
+        "priority": "medium"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "Can you explain why I was charged twice for my order?",
+        "priority": "medium"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "Please fix the search feature because it frequently returns incorrect results.",
+        "priority": "medium"
+    },
+    {
+        "issue_type": "compliment",
+        "description": "Your staff were very helpful, but my refund is still overdue.",
+        "priority": "medium"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "I was charged twice for a $500 purchase and cannot cover my bills.",
+        "priority": "high"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "Why was $850 deducted from my account twice for the same order?",
+        "priority": "high"
+    },
+    {
+        "issue_type": "general",
+        "description": "My business account is locked and I cannot process any customer orders.",
+        "priority": "high"
+    },
+    {
+        "issue_type": "other",
+        "description": "My $1200 order was marked delivered but never arrived.",
+        "priority": "high"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "Someone is accessing my account and making unauthorized purchases right now.",
+        "priority": "critical"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "Please remove the customer payment information currently visible on your public website.",
+        "priority": "critical"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "What should I do? Your device is smoking and overheating while plugged in.",
+        "priority": "critical"
+    },
+    {
+        "issue_type": "other",
+        "description": "All customers are unable to use the production payment system right now.",
+        "priority": "critical"
+    }
+]

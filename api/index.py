@@ -8,7 +8,7 @@ from email.message import EmailMessage
 
 from dotenv import load_dotenv
 
-load_dotenv()
+load_dotenv(override=True)
 
 username = os.getenv("MONGO_USERNAME")
 password = os.getenv("MONGO_PASSWORD")

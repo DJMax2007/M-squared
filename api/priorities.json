@@ -1,0 +1,7 @@
+{
+    "very_low": "Compliments, optional suggestions and general feedback that require no immediate action.",
+    "low": "Routine information requests, minor inconveniences and cosmetic issues that do not meaningfully affect normal usage.",
+    "medium": "Problems requiring investigation or corrective action but without significant financial loss, immediate danger or major disruption.",
+    "high": "Problems involving significant financial impact, loss of essential functionality or major disruption requiring prompt attention.",
+    "critical": "Immediate safety threats, active security breaches, ongoing unauthorized transactions, exposure of sensitive information or severe ongoing service outages."
+}

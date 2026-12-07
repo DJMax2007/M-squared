@@ -1,0 +1,45 @@
+{
+    "account_and_access": [
+        "login_issue",
+        "password_reset",
+        "account_registration",
+        "account_settings",
+        "other"
+    ],
+    "billing_and_payment": [
+        "duplicate_charge",
+        "incorrect_charge",
+        "refund_request",
+        "payment_failure",
+        "other"
+    ],
+    "technical_issue": [
+        "website_error",
+        "performance_issue",
+        "broken_feature",
+        "compatibility_issue",
+        "other"
+    ],
+    "product_and_service": [
+        "product_quality",
+        "service_quality",
+        "delivery_issue",
+        "availability",
+        "other"
+    ],
+    "customer_support": [
+        "staff_conduct",
+        "response_time",
+        "unresolved_issue",
+        "other"
+    ],
+    "general": [
+        "business_information",
+        "general_feedback",
+        "feature_suggestion",
+        "other"
+    ],
+    "other": [
+        "unclassified"
+    ]
+}
