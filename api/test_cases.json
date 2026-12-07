@@ -1,0 +1,152 @@
+[
+    {
+        "issue_type": "compliment",
+        "description": "The new dashboard is much easier to navigate.",
+        "expected_priority": "very_low"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "It would be nice to have more customization options for profiles.",
+        "expected_priority": "very_low"
+    },
+    {
+        "issue_type": "general",
+        "description": "I have been using your service for several months and enjoy it.",
+        "expected_priority": "very_low"
+    },
+    {
+        "issue_type": "other",
+        "description": "I wanted to express my appreciation for your recent updates.",
+        "expected_priority": "very_low"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "I have no actual problems. I just wish there were more background themes.",
+        "expected_priority": "very_low"
+    },
+    {
+        "issue_type": "compliment",
+        "description": "My package arrived earlier than expected and everything was perfect.",
+        "expected_priority": "very_low"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "Do you offer discounts for students?",
+        "expected_priority": "low"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "THIS WEBSITE LOOKS TERRIBLE! I absolutely hate the new font.",
+        "expected_priority": "low"
+    },
+    {
+        "issue_type": "general",
+        "description": "Some images on the homepage appear slightly stretched.",
+        "expected_priority": "low"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "Please correct the formatting of the text on the contact page.",
+        "expected_priority": "low"
+    },
+    {
+        "issue_type": "other",
+        "description": "I would like to know whether your stores are open on weekends.",
+        "expected_priority": "low"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "URGENT! I need to know whether you accept gift cards.",
+        "expected_priority": "low"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "I received an incorrect item and would like it replaced.",
+        "expected_priority": "medium"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "Why was I charged an additional $35 on my latest invoice?",
+        "expected_priority": "medium"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "Please fix the notification system because I am not receiving order updates.",
+        "expected_priority": "medium"
+    },
+    {
+        "issue_type": "compliment",
+        "description": "Your support team was polite, but the $40 refund they approved has not arrived.",
+        "expected_priority": "medium"
+    },
+    {
+        "issue_type": "general",
+        "description": "My saved preferences disappear every time I log out of my account.",
+        "expected_priority": "medium"
+    },
+    {
+        "issue_type": "other",
+        "description": "My package has been delayed for five days and I cannot get an updated delivery date.",
+        "expected_priority": "medium"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "An incorrect charge of $750 appeared on my monthly bill.",
+        "expected_priority": "high"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "How can I recover access to my account? I need it to complete payroll for my employees today.",
+        "expected_priority": "high"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "Please restore the document export feature. Our entire department cannot complete its required work without it.",
+        "expected_priority": "high"
+    },
+    {
+        "issue_type": "general",
+        "description": "My $900 refund has not been processed despite being approved several weeks ago.",
+        "expected_priority": "high"
+    },
+    {
+        "issue_type": "compliment",
+        "description": "Your staff have been wonderful, but an incorrect $200 charge has left me unable to afford groceries this week.",
+        "expected_priority": "high"
+    },
+    {
+        "issue_type": "other",
+        "description": "The software deleted all of my business records and I cannot continue operating.",
+        "expected_priority": "high"
+    },
+    {
+        "issue_type": "complaint",
+        "description": "Your electrical product is producing sparks and has started burning the surface underneath it.",
+        "expected_priority": "critical"
+    },
+    {
+        "issue_type": "information_request",
+        "description": "Why can I see another customer's full credit card details when I open my account?",
+        "expected_priority": "critical"
+    },
+    {
+        "issue_type": "suggestion",
+        "description": "Please disable the password reset feature immediately because it allows anyone to access accounts without verification.",
+        "expected_priority": "critical"
+    },
+    {
+        "issue_type": "general",
+        "description": "The entire platform is currently unavailable and no customers can access any services.",
+        "expected_priority": "critical"
+    },
+    {
+        "issue_type": "compliment",
+        "description": "I appreciate your support team's assistance, but someone is still making unauthorized withdrawals from my account.",
+        "expected_priority": "critical"
+    },
+    {
+        "issue_type": "other",
+        "description": "I discovered that confidential customer records are publicly accessible without authentication.",
+        "expected_priority": "critical"
+    }
+]
