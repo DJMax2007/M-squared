@@ -284,7 +284,9 @@ def submit():
         else:
             from gemini import analyze_feedback
 
-        raise Exception("Simulated AI failure")
+        ai_analysis = analyze_feedback(
+            issue, description
+        )
 
         print("AI analysis completed successfully")
 
