@@ -47,6 +47,9 @@ MONGO_DB=yourdbname
 # Email (Gmail)
 EMAIL_USER=your_email@gmail.com
 EMAIL_PASS=your_app_password
+
+# Gemini API
+GEMINI_API_KEY=gyour_gemini_apikey
 ```
 > ⚠️ Use Gmail App Passwords if using Gmail.
 
